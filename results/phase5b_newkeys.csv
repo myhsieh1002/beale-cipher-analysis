@@ -1,0 +1,10 @@
+cipher,key,tokens,bigram,bigram_z,word_hit,word_hit_z,chi2,chi2_z
+1,body_pg_watts_hymns.txt,60843,-3.7733,0.108,34.21,0.985,283.53,-0.299
+1,body_pg_wirt_henry.txt,139034,-3.6184,1.635,34.95,0.412,325.74,-0.156
+1,body_pg_beale_pamphlet.txt,11205,-4.0009,-3.471,28.11,0.470,439.40,-2.187
+2,body_pg_watts_hymns.txt,60843,-3.7140,-0.098,31.55,-0.725,487.98,-1.645
+2,body_pg_wirt_henry.txt,139034,-3.7784,0.491,38.56,0.788,723.55,-2.240
+2,body_pg_beale_pamphlet.txt,11205,-4.0399,-4.171,21.74,-0.911,1014.58,-8.472
+3,body_pg_watts_hymns.txt,60843,-3.8019,-1.091,42.74,0.752,457.20,-2.702
+3,body_pg_wirt_henry.txt,139034,-3.6660,2.062,38.90,0.719,378.84,1.036
+3,body_pg_beale_pamphlet.txt,11205,-4.0351,-3.592,23.49,-0.595,839.10,-7.296

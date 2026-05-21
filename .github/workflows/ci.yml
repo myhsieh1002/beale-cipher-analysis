@@ -1,0 +1,36 @@
+name: smoke-test
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run smoke test
+        run: python3 scripts/smoke_test.py
+
+      - name: Lint MATLAB scripts (syntax-only check via shebang grep)
+        run: |
+          # Cheap sanity: every MATLAB script in scripts/ must reference
+          # BEALE_REPO so it works with the run_all.m driver.
+          missing=""
+          for f in scripts/*.m; do
+            if ! grep -q "BEALE_REPO\|fileparts" "$f"; then
+              missing="$missing $f"
+            fi
+          done
+          if [ -n "$missing" ]; then
+            echo "Scripts missing BEALE_REPO setup:$missing"
+            exit 1
+          fi
+          echo "All MATLAB scripts use the repo-relative path convention."

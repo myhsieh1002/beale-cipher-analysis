@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+._*
+
+# MATLAB
+*.asv
+*.autosave
+*.m~
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Editor swap files
+*.swp
+*.swo
+
+# Local mirror used by run_all.m
+# (do NOT commit /tmp/beale_repo if symlinked here)
+beale_repo_mirror/
