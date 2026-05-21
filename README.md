@@ -1,6 +1,6 @@
 # Beale-Ciphers Reproducible Analysis
 
-This repo runs an end-to-end statistical analysis of the three Beale ciphers (Ward, 1885) and converges on the verdict summarised in [MEMO.md](MEMO.md): cipher 2 is a real Declaration-of-Independence book cipher; ciphers 1 and 3 are hoaxes with high posterior probability.
+This repo runs an end-to-end statistical analysis of the three Beale ciphers (Ward, 1885) and converges on the verdict summarised in [MEMO.md](MEMO.md): cipher 2 is a real Declaration-of-Independence book cipher; ciphers 1 and 3 are hoaxes with high posterior probability. For the full project narrative — how each conclusion was reached, what surprises emerged, what would change the verdict — see [NARRATIVE.md](NARRATIVE.md).
 
 **Headline results:**
 
@@ -8,7 +8,7 @@ This repo runs an end-to-end statistical analysis of the three Beale ciphers (Wa
 |---:|---|---:|---:|
 | 1 | Declaration (base) + 26 Caesar shifts + 33 Vigenère keywords + transposition (periods 2–25) + all 157,248 Hill 2×2 matrices | −3.55 (Caesar, k=4 transposition) | **≈ 99 %** |
 | 2 | Declaration of Independence | **−2.82 (real English)** | < 0.1 % (it is a real cipher) |
-| 3 | Wirt's *Patrick Henry* (best of 10 candidates) | −3.67 | **≈ 90–92 %** |
+| 3 | Wirt's *Patrick Henry* (best of 10 candidates, plus transposition + Hill 2×2 on top 5 keys) | −3.46 (Declaration + transposition k=9) | **≈ 88–92 %** |
 
 For comparison: real English bigram log-prob ≈ −2.6 (KJV-trained model). The cipher-2 anchor at −2.82 is the only point in the whole landscape that touches English.
 
@@ -47,6 +47,7 @@ run_all
 repo/
 ├── README.md                ← you are here
 ├── MEMO.md                  ← 1-page executive summary
+├── NARRATIVE.md             ← long-form project walkthrough (~5k words)
 ├── run_all.m                ← top-level MATLAB driver
 ├── mirror_to_tmp.sh         ← workaround for iCloud `**` path bug
 ├── LICENSE
