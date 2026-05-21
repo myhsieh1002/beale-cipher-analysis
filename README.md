@@ -1,6 +1,6 @@
 # Beale-Ciphers Reproducible Analysis
 
-This repo runs an end-to-end statistical analysis of the three Beale ciphers (Ward, 1885) and converges on the verdict summarised in [MEMO.md](MEMO.md): cipher 2 is a real Declaration-of-Independence book cipher; ciphers 1 and 3 are hoaxes with high posterior probability. For the full project narrative — how each conclusion was reached, what surprises emerged, what would change the verdict — see [NARRATIVE.md](NARRATIVE.md).
+This repo runs an end-to-end statistical analysis of the three Beale ciphers (Ward, 1885) and converges on the verdict summarised in [MEMO.md](MEMO.md): cipher 2 is a real Declaration-of-Independence book cipher; ciphers 1 and 3 are hoaxes with high posterior probability. For the full project narrative — how each conclusion was reached, what surprises emerged, what would change the verdict — see [NARRATIVE.md](NARRATIVE.md) (English) or [NARRATIVE_zh-TW.md](NARRATIVE_zh-TW.md) (繁體中文).
 
 **Headline results:**
 
@@ -48,6 +48,7 @@ repo/
 ├── README.md                ← you are here
 ├── MEMO.md                  ← 1-page executive summary
 ├── NARRATIVE.md             ← long-form project walkthrough (~5k words)
+├── NARRATIVE_zh-TW.md       ← 繁體中文對照版
 ├── run_all.m                ← top-level MATLAB driver
 ├── mirror_to_tmp.sh         ← workaround for iCloud `**` path bug
 ├── LICENSE
