@@ -14,9 +14,9 @@ A Reproducible Re-examination of Beale Ciphers B1 and B3: Systematically Closing
 - Vice Director, School of Medicine, Chung Shan Medical University, Taichung, Taiwan
 
 **Corresponding author:** Ming-Yu Hsieh
-**Email:** [email to be inserted]
-**ORCID:** [ORCID iD to be inserted, if available]
-**Postal address:** [institutional address to be inserted]
+**Email:** cshy1392@csh.org.tw
+**ORCID:** 0000-0002-5797-3474
+**Postal address:** 3F-7, No. 189, Futian 1st Street, South District, Taichung City, Taiwan (R.O.C.)
 
 (Single author.)
 

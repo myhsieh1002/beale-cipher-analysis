@@ -3,14 +3,15 @@ title: "Beale 密碼 B1 與 B3 的可重現再檢驗：系統性封閉複合密�
 author:
   - name: "Ming-Yu Hsieh（謝明諭）"
     affiliation: "中山醫學大學附設醫院 實證醫學中心；中山醫學大學 醫學系，台灣台中"
-    email: "[email 待填]"
+    email: "cshy1392@csh.org.tw"
+    orcid: "0000-0002-5797-3474"
 keywords: "Beale 密碼; 書本密碼; 歷史密碼分析; 騙局偵測; 可重現性; 重合指數"
 date: "2026"
 ---
 
 **Ming-Yu Hsieh（謝明諭）**
 中山醫學大學附設醫院 實證醫學中心 主任；中山醫學大學 醫學系 副主任，台灣台中
-通訊：[email 待填]
+通訊：cshy1392@csh.org.tw · ORCID：0000-0002-5797-3474
 
 > 此為英文投稿稿 manuscript.md 的繁體中文對照版（供校稿）。技術術語多採雙語並陳；所有數值、表格、引文與英文版一致。
 

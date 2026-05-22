@@ -3,7 +3,8 @@ title: "A Reproducible Re-examination of Beale Ciphers B1 and B3: Systematically
 author:
   - name: "Ming-Yu Hsieh"
     affiliation: "Center for Evidence-Based Medicine, Chung Shan Medical University Hospital; and School of Medicine, Chung Shan Medical University, Taichung, Taiwan"
-    email: "[email to be inserted]"
+    email: "cshy1392@csh.org.tw"
+    orcid: "0000-0002-5797-3474"
 keywords: "Beale ciphers; book cipher; historical cryptanalysis; hoax detection; reproducibility; index of coincidence"
 date: "2026"
 ---
@@ -11,7 +12,7 @@ date: "2026"
 **Ming-Yu Hsieh**
 Director, Center for Evidence-Based Medicine, Chung Shan Medical University Hospital, Taichung, Taiwan; and
 Vice Director, School of Medicine, Chung Shan Medical University, Taichung, Taiwan
-Correspondence: [email to be inserted]
+Correspondence: cshy1392@csh.org.tw · ORCID: 0000-0002-5797-3474
 
 # Abstract
 
