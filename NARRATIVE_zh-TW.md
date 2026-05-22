@@ -219,6 +219,6 @@ Phase 6 commit 兩天後，最後的便宜殘餘掃，設計用來收尾密碼 3
 
 ## XIV. 尾聲
 
-本專案歷時約兩天集中工作，使用 MATLAB R2025b 透過 MCP 橋接器，加上一個維護測試 scaffolding 的 coding agent、四個 Phase 5 對抗審查並行 subagent，以及使用者作為專案主導做方法呼叫與問題集策展。完整 pipeline 從乾淨 checkout 透過 `run_all.m` 在 Xeon W-2150B 上 ~5 分鐘跑完。CI 每次 push 跑 Python smoke test。Repo 位於 `myhsieh1002/beale-cipher-analysis`（私有）。
+本專案歷時約兩天集中工作，使用 MATLAB R2025b 透過 MCP 橋接器，加上一個維護測試 scaffolding 的 coding agent、四個 Phase 5 對抗審查並行 subagent，以及使用者作為專案主導做方法呼叫與問題集策展。完整 pipeline 從乾淨 checkout 透過 `run_all.m` 在 Xeon W-2150B 上 ~5 分鐘跑完。CI 每次 push 跑 Python smoke test。Repo 隨本投稿提供；為匿名審查，此處略去其公開網址。
 
 依本專案每個測試的見解，Beale 密碼**沒有藏寶藏**。密碼 2 藏的是寶藏的**清單描述**——那部分是真的。密碼 1 與密碼 3 應該藏地點和姓名。那兩份密碼裡的數字並非從 plaintext 加密來的；是由某個把《獨立宣言》打開放在面前、沿字母走過去抓字位的人組裝出來的。為什麼？要嘛是詐欺（Ward 在 1885 賣小冊子），要嘛是個長出獠牙的玩笑，要嘛是個帶著意義跟作者一同入土的私人密碼。答案是什麼，比「定位密碼解不出來，不是因為沒人找到鑰文，是因為從來沒有鑰文」這個事實重要不到哪裡去。
