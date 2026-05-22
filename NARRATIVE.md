@@ -14,6 +14,22 @@ This project replicates the well-known cipher-2 positive control, then mounts a 
 
 ---
 
+## What this report means by *hoax*
+
+"Hoax" here is a precise, positive claim — not "we gave up because we couldn't solve it." It means:
+
+> **The cipher numbers were not produced by encrypting any meaningful plaintext. They were constructed to look like a cipher while encoding no message.** Ciphers 1 and 3 don't decrypt not because the right key hasn't been found, but because there is nothing inside them to decrypt.
+
+It is worth separating this from three adjacent claims it is *not*:
+
+1. *"The cipher is real, the key just hasn't been found yet."* — We argue against this (residual probability: cipher 1 < 1 %, cipher 3 ~6–10 %).
+2. *"It uses a scheme we didn't test."* — Largely falsified: Vigenère, Beaufort, Autokey, columnar transposition, and the full space of Hill 2×2 matrices were all swept.
+3. *"The whole Beale story is a fabrication Ward invented to sell pamphlets."* — Compatible with our result, but this is a **historical** claim that our statistics cannot establish. We proved something narrower and firmer: a mathematical property of the three numeric arrays themselves. We did **not** prove Ward lied or that no treasure ever physically existed.
+
+The "why" behind the construction — fraud, a joke that grew teeth, or a private code whose meaning died with its author — is **speculation**; statistics can establish *how* the numbers were built, not the motive. See §XIV.
+
+One-line version: *cipher 2 really does encode the treasure inventory (broken since 1885); the numbers in cipher 1 (location) and cipher 3 (names) are constructs. The location cipher doesn't decrypt because there was never a lock, not because no one found the key.* Confidence: cipher 1 ~99 %, cipher 3 ~88–92 %.
+
 ## II. Phase 1 — Anchoring on the cipher-2 positive control
 
 Before testing anything ambitious, you need to know that your harness can detect a real cipher when given one. Cipher 2 is that test. Ward's pamphlet says: take the Declaration of Independence, number each word starting at "When in the Course…" as word 1, and replace each cipher number *n* with the first letter of word *n*. We implemented exactly this against a clean Project Gutenberg copy of the Declaration.
@@ -43,6 +59,12 @@ The next move was simple in concept and exhausting in scope: tokenize seven cano
 Scoring used three independent metrics: mean bigram log-probability (trained on the KJV body), substring rate of common English words (THE, AND, OF…), and χ² of single-letter frequency vs English. Each metric was z-scored against a per-pair null of 200 random integer sequences indexed into the *same* key. The cipher-2 / Declaration anchor produced z = +12.46 on bigram, +5.04 on word hits, +6.95 on χ². Every other entry — 20 (cipher × key) combinations between cipher 1 and cipher 3 and the seven keys — produced z-scores between −5 and +2, with bigram values between −4.06 and −3.60. **The Phase 3 wide scan failed to find a second working key**, full stop.
 
 The most striking finding of Phase 3 had nothing to do with the wide scan. It was the Gillogly anomaly, replicated cleanly. When cipher 1 is decoded against the Declaration (using only the 98 % of cipher numbers that fall within the Declaration's word count), the resulting 510-letter string contains, at position 186, the substring **`DEFGHIIJKLMMNO`** — fourteen consecutive letters in non-decreasing alphabetical order. We checked this against two nulls: random English-frequency strings of the same length (1,000 trials, max-run-length 99th-percentile = 5, p(max ≥ 14) < 0.001) and random integers indexed into the Declaration (20,000 trials, max ever observed = 10, p < 5×10⁻⁵). The 14-letter run is essentially impossible under any English-plaintext null. It is, however, comfortably reproducible by an "alphabet-walking hoaxer" model — which we built next.
+
+There is a subtlety here that turns out to be the whole game. The 14-run `DEFGHIIJKLMMNO` appears exactly **once** in cipher 1 (compact letter position 185, cipher positions 191–204) and **zero** times in ciphers 2 and 3. Its number group is `[320, 37, 122, 113, 6, 140, 8, 120, 305, 42, 58, 461, 44, 106]` — non-arithmetic, random-looking. But the mapping from numbers to letters is *massively many-to-one*: the Declaration contains 37 words starting with D, 36 with E, 63 with F, 19 with G, 80 with H, 68 with I, 10 with J, 4 with K, 34 with L, 29 with M, 19 with N, 147 with O. The number of *distinct* cipher-number tuples that would all decode to the same string `DEFGHIIJKLMMNO` is the product of those bucket sizes:
+
+> **≈ 1.88 × 10²¹** (precisely 1,884,135,044,879,552,102,400).
+
+This is the crux of the construction argument. A genuine encryptor's numbers are *forced* by the plaintext — they have no freedom, and the decoded letters would not happen to form an alphabetic ladder. A constructor, by contrast, decides on the target letters *first* (D, E, F, G…) and then grabs any convenient Declaration word for each — and has ~10²¹ ways to do it. That freedom is exactly why the resulting numbers look random and non-arithmetic while the letters line up into a ladder. **The numbers' apparent randomness is camouflage; the structure lives in the letter layer.** It is also why the alphabet-walking simulation reproduces the anomaly so cheaply — it merely samples a random word from each letter's bucket, and the buckets are large. The numbers themselves prove nothing (any of 10²¹ tuples would serve); the fact that *requires explanation* is why the decoded **letters** form a ladder at all, and only deliberate construction explains that.
 
 ---
 
