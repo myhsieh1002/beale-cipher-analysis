@@ -1,5 +1,22 @@
 # Beale-Ciphers Reproducible Analysis
 
+[![Cryptologia DOI](https://img.shields.io/badge/Cryptologia-10.1080%2F01611194.2026.2698071-blue)](https://doi.org/10.1080/01611194.2026.2698071)
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21193924.svg)](https://doi.org/10.5281/zenodo.21193924)
+
+**Published:** Hsieh, M.-Y. (2026). *A reproducible re-examination of Beale ciphers B1 and B3: systematically closing the composite-cipher hypotheses, with methodological cautions.* **Cryptologia.** <https://doi.org/10.1080/01611194.2026.2698071>
+
+**Archive:** A permanent snapshot of the code and data corresponding to the published article is preserved at Zenodo: <https://doi.org/10.5281/zenodo.21193924>
+
+### Cite this work
+
+> Hsieh, M.-Y. (2026). A reproducible re-examination of Beale ciphers B1 and B3: systematically closing the composite-cipher hypotheses, with methodological cautions. *Cryptologia*. https://doi.org/10.1080/01611194.2026.2698071
+
+To cite the code and data archive specifically:
+
+> Hsieh, M.-Y. (2026). *beale-cipher-analysis* (v1.0.0) [Data set and code]. Zenodo. https://doi.org/10.5281/zenodo.21193924
+
+---
+
 This repo runs an end-to-end statistical analysis of the three Beale ciphers (Ward, 1885) and converges on the verdict summarised in [MEMO.md](MEMO.md): cipher 2 is a real Declaration-of-Independence book cipher; ciphers 1 and 3 are hoaxes with high posterior probability. For the full project narrative — how each conclusion was reached, what surprises emerged, what would change the verdict — see [NARRATIVE.md](NARRATIVE.md) (English) or [NARRATIVE_zh-TW.md](NARRATIVE_zh-TW.md) (繁體中文).
 
 **Headline results:**
