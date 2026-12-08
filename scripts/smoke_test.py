@@ -78,7 +78,7 @@ def main() -> int:
 
     # --- Test 1: cipher 2 positive control ---
     c2 = json.loads((DATA / "cipher2.json").read_text())
-    assert len(c2) == 761 and max(c2) == 1005, \
+    assert len(c2) == 762 and max(c2) == 1005, \
         f"cipher 2 array shape regressed: n={len(c2)}, max={max(c2)}"
     pt2 = decode_cipher(c2, fl)
     L = min(len(CANONICAL_HEAD), len(pt2))

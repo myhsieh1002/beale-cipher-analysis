@@ -29,6 +29,23 @@ This repo runs an end-to-end statistical analysis of the three Beale ciphers (Wa
 
 For comparison: real English bigram log-prob ≈ −2.6 (KJV-trained model). The cipher-2 anchor at −2.82 is the only point in the whole landscape that touches English.
 
+## Data corrections (December 2026, after publication)
+
+Four numbers in the cipher transcriptions differed from the validated Wikisource transcription of the 1885 pamphlet (Page:Beale_Papers.djvu/20–23, proofread level 4). They have been corrected in `data/cipher2*.{json,txt}` and `data/cipher3*.{json,txt}`:
+
+| cipher | position (0-based) | was | now | evidence |
+|---|---:|---|---|---|
+| B2 | 114 | *(missing)* | 6 | Decoded with the pamphlet's Declaration numbering, "the ollowing articles" becomes "the **f**ollowing articles" |
+| B2 | 252 | 515 | 505 | "poundd of gold" → "pound**s** of gold" |
+| B2 | 589 | 188 | 138 | "covtrs" → "cov**e**rs" |
+| B3 | 91 | 151 | 154 | Wikisource reading; B3 has no known plaintext to check against |
+
+B2 therefore has **762** numbers, not the 761 reported in Table 1 of the published article. B1 is unchanged. Because each number in a book cipher is decoded independently, these corrections change at most one letter each and do not affect any conclusion of the article; the regression tests (`scripts/smoke_test.py`, `tests/test_beale.m`) pass with the corrected arrays. The full MATLAB pipeline (`run_all.m`) and the files under `results/` and `reports/` have not been regenerated and still reflect the published (uncorrected) arrays.
+
+Related note: `keys/declaration_body.txt` is described in the article as a "clean" Declaration, but its numbering largely retains the miscounts of the pamphlet's printed Declaration (which is why the Gillogly run appears). With a true word count the run shortens to 5 letters; with the pamphlet's own resynchronised numbering it lengthens to 17, and the B2 head match rises from 96/113 to 108/113.
+
+These discrepancies were found by the [beale-keysearch](https://github.com/Frostbyrne/beale-keysearch) project (issue #1), whose data use the Wikisource transcription; thank you.
+
 ## Quickstart
 
 ```bash

@@ -7,7 +7,7 @@ function tests = test_beale
 % Tests verify the load-bearing scientific claims of the project survive
 % as regressions:
 %   1. Input integrity — cipher array lengths and max values match the
-%      published numbers (cipher 1: 520 / max 2906; c2: 761 / 1005;
+%      published numbers (cipher 1: 520 / max 2906; c2: 762 / 1005;
 %      c3: 618 / 975).
 %   2. Cipher 2 positive control — decoding cipher 2 against the
 %      Declaration of Independence yields ≥ 81 % match against the
@@ -39,7 +39,7 @@ end
 
 function testCipher2ArrayShape(tc)
     n = jsondecode(fileread(fullfile(tc.TestData.data, 'cipher2.json')));
-    verifyEqual(tc, numel(n), 761, 'cipher 2 must contain 761 numbers');
+    verifyEqual(tc, numel(n), 762, 'cipher 2 must contain 762 numbers');
     verifyEqual(tc, max(n), 1005, 'cipher 2 max value must be 1005');
 end
 
