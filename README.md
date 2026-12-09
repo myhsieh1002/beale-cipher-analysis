@@ -44,7 +44,7 @@ B2 therefore has **762** numbers, not the 761 reported in Table 1 of the publish
 
 Related note: `keys/declaration_body.txt` is described in the article as a "clean" Declaration, but its numbering largely retains the miscounts of the pamphlet's printed Declaration (which is why the Gillogly run appears). With a true word count the run shortens to 5 letters; with the pamphlet's own resynchronised numbering it lengthens to 17, and the B2 head match rises from 96/113 to 108/113.
 
-These discrepancies were found by the [beale-keysearch](https://github.com/Frostbyrne/beale-keysearch) project (issue #1), whose data use the Wikisource transcription; thank you.
+These discrepancies were found by the [beale-keysearch](https://github.com/Frostbyrne/beale-keysearch) project ([doi:10.5281/zenodo.25011663](https://doi.org/10.5281/zenodo.25011663); issue #1), whose data use the Wikisource transcription; thank you.
 
 ## Quickstart
 
